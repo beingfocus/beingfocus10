@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEING FOCUS | Protocol 01</title>
+    <style>
+        :root {
+            --bg: #050505;
+            --accent: #FF3B2F; /* Vibrant Focus Red */
+            --text: #FFFFFF;
+            --text-dim: #999999;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Inter', -apple-system, sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Ambient Glow Layer */
+        .ambient {
+            position: fixed;
+            width: 100vw;
+            height: 100vh;
+            background: radial-gradient(circle at 50% 30%, rgba(255, 59, 47, 0.05) 0%, transparent 70%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 5vw;
+        }
+
+        /* TOP NAVIGATION */
+        nav {
+            padding: 40px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.3em;
+            color: var(--text-dim);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start; /* Consistent with left-aligned branding */
+            text-align: left;
+        }
+
+        /* THE SIGNATURE DOT (HEADSPACE STYLE) */
+        .focus-dot {
+            width: 28px;
+            height: 28px;
+            background: var(--accent);
+            border-radius: 50%;
+            margin-bottom: 40px;
+            box-shadow: 0 0 40px var(--accent);
+            animation: breathe 4s infinite ease-in-out;
+        }
+
+        @keyframes breathe {
+            0%, 100% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.15); opacity: 1; box-shadow: 0 0 60px var(--accent); }
+        }
+
+        /* INCREASED BRAND SIZE - 8.5vw */
+        .brand-name {
+            font-size: 8.5vw;
+            font-weight: 900;
+            line-height: 0.85;
+            text-transform: uppercase;
+            letter-spacing: -0.06em;
+            margin: 0;
+        }
+
+        .brand-name span {
+            color: var(--accent);
+        }
+
+        /* HEADSPACE STYLE TAGLINE - 5.5vw */
+        .tagline {
+            font-size: 5.5vw;
+            font-weight: 300;
+            color: var(--text-dim);
+            letter-spacing: -0.04em;
+            margin: 10px 0 40px 0;
+            line-height: 1;
+        }
+
+        .hero-desc {
+            max-width: 500px;
+            color: var(--text-dim);
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        /* THE CALL TO ACTION */
+        .cta-pill {
+            background: var(--accent);
+            color: white;
+            padding: 24px 65px;
+            border-radius: 100px;
+            text-decoration: none;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            transition: 0.4s cubic-bezier(0.2, 1, 0.3, 1);
+        }
+
+        .cta-pill:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(255, 59, 47, 0.4);
+            filter: brightness(1.1);
+        }
+
+        /* MINIMAL INFO BLOCKS */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 60px;
+            margin-top: 100px;
+            padding-bottom: 100px;
+            max-width: 1000px;
+        }
+
+        .info-item h4 {
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.2em;
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        .info-item p {
+            color: var(--text-dim);
+            font-size: 1rem;
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .brand-name { font-size: 15vw; }
+            .tagline { font-size: 12vw; }
+            .info-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="ambient"></div>
+
+    <div class="container">
+        <nav>
+            <div>Being Focus // Protocol 01 [cite: 1, 152]</div>
+            <div style="color: var(--accent)">● Waitlist Active</div>
+        </nav>
+
+        <section class="hero">
+            <div class="focus-dot"></div>
+            
+            <h1 class="brand-name">Being <span>Focus</span> [cite: 1, 54]</h1>
+            <h2 class="tagline">Reclaim your mind. [cite: 3, 54]</h2>
+            
+            <p class="hero-desc">
+                The average attention span has fallen to just 8 seconds[cite: 9]. 
+                Being Focus is your personal attention coach designed to rebuild your focus muscles[cite: 54, 56].
+            </p>
+
+            <a href="#" class="cta-pill">Start Your Journey [cite: 157]</a>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <h4>The Attention Crisis [cite: 6]</h4>
+                    <p>Research shows our attention spans are now shorter than a goldfish's[cite: 9]. We help you regain control of your digital life.</p>
+                </div>
+                <div class="info-item">
+                    <h4>Smart Protocol [cite: 63]</h4>
+                    <p>Intelligent tracking identifies peak productivity hours and common distraction triggers as they happen[cite: 66, 77].</p>
+                </div>
+                <div class="info-item">
+                    <h4>Mindful Learning [cite: 111]</h4>
+                    <p>Access science-backed exercises and courses designed by experts to strengthen your focus muscles[cite: 119, 124].</p>
+                </div>
+                <div class="info-item">
+                    <h4>Physical Evolution [cite: 154]</h4>
+                    <p>Our vision includes offline co-working spaces and cafés optimized specifically for deep work and genuine connection[cite: 151].</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
